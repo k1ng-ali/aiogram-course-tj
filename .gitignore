@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Токенҳо ва конфигуратсия
+.env
+config_local.py
+
+# Базаи додаҳо
+*.db
+*.sqlite
+*.sqlite3
+
+# Логҳо
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
